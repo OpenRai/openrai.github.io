@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "openrai_github_io",
+  "project_id": "9667c2cf-ec8d-4301-8ffb-e5ab41cfa135"
+}
