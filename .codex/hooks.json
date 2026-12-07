@@ -14,15 +14,16 @@
     ],
     "PostToolUse": [
       {
+        "matcher": "Edit|Write|apply_patch",
         "hooks": [
           {
-            "command": "node \".agents/skills/impeccable/scripts/hook.mjs\"",
-            "statusMessage": "Checking UI changes",
+            "type": "command",
+            "command": "[ ! -f \".agents/skills/impeccable/scripts/hook.mjs\" ] || node \".agents/skills/impeccable/scripts/hook.mjs\"",
             "timeout": 5,
-            "type": "command"
+            "statusMessage": "Checking UI changes",
+            "commandWindows": "if exist \".agents/skills/impeccable/scripts/hook.mjs\" (node \".agents/skills/impeccable/scripts/hook.mjs\" & exit /b)"
           }
-        ],
-        "matcher": "Edit|Write|apply_patch"
+        ]
       }
     ],
     "PreCompact": [
@@ -53,10 +54,11 @@
       {
         "hooks": [
           {
-            "command": "node \".agents/skills/impeccable/scripts/hook.mjs\"",
-            "statusMessage": "Design deep pass",
+            "type": "command",
+            "command": "[ ! -f \".agents/skills/impeccable/scripts/hook.mjs\" ] || node \".agents/skills/impeccable/scripts/hook.mjs\"",
             "timeout": 30,
-            "type": "command"
+            "statusMessage": "Design deep pass",
+            "commandWindows": "if exist \".agents/skills/impeccable/scripts/hook.mjs\" (node \".agents/skills/impeccable/scripts/hook.mjs\" & exit /b)"
           }
         ]
       }
