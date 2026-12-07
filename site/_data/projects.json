@@ -1,0 +1,98 @@
+[
+  {
+    "name": "RaiFlow",
+    "url": "https://github.com/OpenRai/RaiFlow",
+    "category": "infrastructure",
+    "status": "Payment runtime",
+    "desc": "Turn node RPC observations into payment detection, settlement and application events.",
+    "featured": true
+  },
+  {
+    "name": "nano-rpc-gateway",
+    "url": "https://github.com/OpenRai/nano-rpc-gateway",
+    "category": "infrastructure",
+    "status": "Gateway",
+    "desc": "Expose Nano and RsNano node calls through JSON-RPC 2.0, with read batching, discovery and confirmation streams.",
+    "featured": true
+  },
+  {
+    "name": "Standards",
+    "url": "https://github.com/OpenRai/Standards",
+    "category": "standards",
+    "status": "Specifications",
+    "desc": "Review the ORIS proposals and their implementation status.",
+    "featured": true
+  },
+  {
+    "name": "timeline",
+    "url": "https://github.com/OpenRai/timeline",
+    "category": "research",
+    "status": "Historical research",
+    "desc": "Follow Nano wallets, services and events through dated records and linked sources.",
+    "featured": true
+  },
+  {
+    "name": "nano-core",
+    "url": "https://github.com/OpenRai/nano-core",
+    "category": "infrastructure",
+    "status": "TypeScript library",
+    "desc": "Use typed RPC, WebSocket transport, work generation and precision-safe XNO amounts.",
+    "featured": false
+  },
+  {
+    "name": "noms",
+    "url": "https://github.com/OpenRai/noms",
+    "category": "standards",
+    "status": "Reference implementation",
+    "desc": "Check Rust and TypeScript message signing against the ORIS-001 conformance corpus.",
+    "featured": false
+  },
+  {
+    "name": "NaultCore",
+    "url": "https://github.com/OpenRai/NaultCore",
+    "category": "tools",
+    "status": "Wallet",
+    "desc": "A modernized fork of the Nault web wallet, with updated Angular and TypeScript dependencies.",
+    "featured": false
+  },
+  {
+    "name": "network-activity-viz",
+    "url": "https://github.com/OpenRai/network-activity-viz",
+    "category": "tools",
+    "status": "Visualization",
+    "desc": "Explore accounts, transfers and confirmed blocks through several views of a Nano feed.",
+    "featured": false
+  },
+  {
+    "name": "nano-snapshot-swarm",
+    "url": "https://github.com/OpenRai/nano-snapshot-swarm",
+    "category": "infrastructure",
+    "status": "Ledger distribution",
+    "desc": "Publish and mirror ledger snapshots using BitTorrent mutable torrents.",
+    "featured": false
+  },
+  {
+    "name": "seedbank",
+    "url": "https://github.com/OpenRai/seedbank",
+    "category": "tools",
+    "status": "Exploration",
+    "desc": "Browse the Nano keyspace, mnemonic-derived accounts and entry permalinks.",
+    "featured": false
+  },
+  {
+    "name": "ows-nano",
+    "url": "https://github.com/OpenRai/ows-nano",
+    "category": "infrastructure",
+    "status": "Rust crate",
+    "desc": "Nano signing, derivation, proof of work and RPC for Open Wallet Standard.",
+    "featured": false
+  },
+  {
+    "name": "ows-core",
+    "url": "https://github.com/OpenRai/ows-core",
+    "category": "infrastructure",
+    "status": "Upstream fork",
+    "desc": "Open Wallet Standard fork for work on policy-gated signing and wallet management.",
+    "featured": false
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Network activity gallery",
+    "desc": "Explore accounts, transfers and confirmed blocks through several views of a Nano feed.",
+    "status": "Browser tool",
+    "url": "https://viz.openrai.org/",
+    "linkText": "Open gallery"
+  },
+  {
+    "name": "NOMS playground",
+    "desc": "Sign and verify off-chain messages using the ORIS-001 reference tools.",
+    "status": "Browser tool",
+    "url": "https://github.com/OpenRai/noms",
+    "linkText": "View playground project"
+  },
+  {
+    "name": "Ledger Snapshot",
+    "desc": "Publish and mirror ledger snapshots using BitTorrent mutable torrents.",
+    "status": "Operator tools",
+    "url": "https://github.com/OpenRai/nano-snapshot-swarm",
+    "linkText": "Read operator documentation"
+  },
+  {
+    "name": "Seedbank",
+    "desc": "Browse the Nano keyspace, mnemonic-derived accounts and entry permalinks.",
+    "status": "Browser tool",
+    "url": "https://github.com/OpenRai/seedbank",
+    "linkText": "View project"
+  }
+]

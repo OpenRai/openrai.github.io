@@ -1,0 +1,10 @@
+---
+layout: base.njk
+eyebrow: OpenRai Journal
+---
+<article class="note">
+  <small>{{ displayDate }} · {{ project }} · {{ category }}</small>
+  {{ content | safe }}
+  <a href="{{ source }}">View source on GitHub ↗</a>
+</article>
+<p><a href="../journal.html">← All journal entries</a></p>

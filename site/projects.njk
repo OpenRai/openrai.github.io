@@ -1,0 +1,11 @@
+---
+layout: base.njk
+permalink: projects.html
+title: Projects
+section: Projects
+description: Source repositories for Nano infrastructure, developer tools and open standards.
+---
+{% from "rows.njk" import row, note %}
+<div class="filters" hidden aria-label="Filter by category" role="group">{% for category in ["all","infrastructure","tools","standards","research"] %}<button data-filter="{{ category }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ category | capitalize }}</button>{% endfor %}</div>
+{% for project in projects %}{{ row(project.url, project.name, project.desc, project.category + " · " + project.status, project.category) }}{% endfor %}
+<script src="script.js" defer></script>

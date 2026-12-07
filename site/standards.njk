@@ -1,0 +1,9 @@
+---
+layout: base.njk
+permalink: standards.html
+title: Standards
+section: Standards
+description: Open proposals for implementing compatible Nano software. Explore the specifications and contribute a review.
+---
+{% from "rows.njk" import row, note %}
+{% for item in standards %}{{ row(item.url,item.name,item.desc,item.status) }}{% endfor %}

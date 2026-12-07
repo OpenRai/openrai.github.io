@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="{{ description or title | escape }}">
+  <title>{{ title | escape }} · OpenRai</title>
+  <link rel="icon" href="{{ prefix }}images/logo.png">
+  <link rel="stylesheet" href="{{ prefix }}portfolio.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header>
+    <a class="brand" href="{{ prefix }}index.html"><img src="{{ prefix }}images/logo.png" width="30" height="30" alt="">OpenRai</a>
+    <nav aria-label="Main navigation">
+      {% for label in ["Projects","Journal","Tools","Standards","Donate"] %}
+      <a href="{{ prefix }}{{ label | lower }}.html"{% if section == label %} aria-current="{{ 'location' if tags and 'post' in tags else 'page' }}"{% endif %}>{{ label }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+  <main id="content">
+    <div class="hero{% if feature %} featured{% endif %}">
+      <div><small>{{ eyebrow or "The OpenRai Initiative" }}</small>
+      <h1>{{ heading or title }}</h1><p>{{ description }}</p></div>
+      {% if feature %}{% include "feature.njk" %}{% endif %}
+    </div>
+    {{ content | safe }}
+  </main>
+  <footer><b>OpenRai</b><nav aria-label="More from OpenRai"><a href="{{ prefix }}journal.html">Journal</a><a href="{{ prefix }}donate.html">Support the work</a><a href="https://github.com/OpenRai">GitHub ↗</a></nav></footer>
+</body>
+</html>

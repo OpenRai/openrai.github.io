@@ -1,0 +1,11 @@
+{
+  "name": "openrai-site",
+  "private": true,
+  "scripts": {
+    "build": "eleventy && node scripts/update-root.mjs",
+    "dev": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}

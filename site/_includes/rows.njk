@@ -1,0 +1,9 @@
+{% macro row(url, name, detail, meta, category) %}
+<a href="{{ url }}" class="row{% if category %} project-row{% endif %}"{% if category %} data-category="{{ category }}"{% endif %}>
+  <b>{% if meta %}<small>{{ meta }}</small>{% endif %}{{ name }}</b>
+  <span>{{ detail }}</span><strong aria-hidden="true">{{ '↗' if url.startsWith('https:') else '→' }}</strong>
+</a>
+{% endmacro %}
+{% macro note(entry) %}
+{{ row('journal/' + entry.fileSlug + '.html', entry.data.project, entry.data.title, entry.data.displayDate) }}
+{% endmacro %}

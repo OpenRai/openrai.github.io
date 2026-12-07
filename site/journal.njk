@@ -1,0 +1,9 @@
+---
+layout: base.njk
+permalink: journal.html
+title: Journal
+section: Journal
+description: Development notes, releases and proposals from across the initiative.
+---
+{% from "rows.njk" import row, note %}
+{% for entry in collections.notes %}{{ note(entry) }}{% endfor %}

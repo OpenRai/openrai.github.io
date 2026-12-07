@@ -1,0 +1,7 @@
+{
+  "layout": "post.njk",
+  "tags": "post",
+  "section": "Journal",
+  "prefix": "../",
+  "permalink": "journal/{{ page.fileSlug }}.html"
+}

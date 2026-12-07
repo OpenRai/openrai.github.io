@@ -1,0 +1,74 @@
+[
+  {
+    "name": "ORIS-001",
+    "desc": "Nano Off-chain Message Signing (NOMS)",
+    "status": "Implementation Draft",
+    "url": "https://github.com/OpenRai/Standards/blob/main/rfcs/ORIS-001.md"
+  },
+  {
+    "name": "ORIS-002",
+    "desc": "NanoNyms: Privacy-Enhancing Reusable Payment Codes",
+    "status": "Implementation Draft",
+    "url": "https://github.com/OpenRai/Standards/blob/main/rfcs/ORIS-002.md"
+  },
+  {
+    "name": "ORIS-003",
+    "desc": "NanoNyms Payment Event Schema",
+    "status": "Working Draft",
+    "url": "https://github.com/OpenRai/Standards/blob/main/rfcs/ORIS-003.md"
+  },
+  {
+    "name": "ORIS-004",
+    "desc": "NanoNyms Nostr Transport Profile",
+    "status": "Working Draft",
+    "url": "https://github.com/OpenRai/Standards/blob/main/rfcs/ORIS-004.md"
+  },
+  {
+    "name": "ORIS-005",
+    "desc": "NanoNyms Profile for x402 Exact Payments",
+    "status": "Working Draft",
+    "url": "https://github.com/OpenRai/Standards/blob/main/rfcs/ORIS-005.md"
+  },
+  {
+    "name": "ORIS-006",
+    "desc": "Nano CAIP Identifiers",
+    "status": "Implementation Draft",
+    "url": "https://github.com/OpenRai/Standards/blob/main/rfcs/ORIS-006.md"
+  },
+  {
+    "name": "ORIS-007",
+    "desc": "Nano Application-Level Metadata, Correlation, and Signaling Patterns",
+    "status": "Working Draft",
+    "url": "https://github.com/OpenRai/Standards/blob/main/rfcs/ORIS-007.md"
+  },
+  {
+    "name": "ORIS-008",
+    "desc": "Reliable Nano Payment Integration",
+    "status": "Working Draft",
+    "url": "https://github.com/OpenRai/Standards/blob/main/rfcs/ORIS-008.md"
+  },
+  {
+    "name": "ORIS-009",
+    "desc": "Nano Payment Targets for payto:",
+    "status": "Working Draft",
+    "url": "https://github.com/OpenRai/Standards/blob/main/rfcs/ORIS-009.md"
+  },
+  {
+    "name": "ORIS-010",
+    "desc": "API-Key Authentication for Nano RPC",
+    "status": "Working Draft",
+    "url": "https://github.com/OpenRai/Standards/blob/main/rfcs/ORIS-010.md"
+  },
+  {
+    "name": "ORIS-011",
+    "desc": "Nano App-Intent URI Profiles",
+    "status": "Working Draft",
+    "url": "https://github.com/OpenRai/Standards/blob/main/rfcs/ORIS-011.md"
+  },
+  {
+    "name": "ORIS-012",
+    "desc": "The rai Sub-Unit and Safe Amount Serialization for Nano Applications",
+    "status": "Working Draft",
+    "url": "https://github.com/OpenRai/Standards/blob/main/rfcs/ORIS-012.md"
+  }
+]

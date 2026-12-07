@@ -1,0 +1,15 @@
+---
+layout: base.njk
+permalink: index.html
+title: OpenRai
+section: OpenRai
+description: Open infrastructure for the Nano network. An independent initiative building tools and standards for Nano services.
+feature: true
+---
+{% from "rows.njk" import row, note %}
+<section><h2>Selected work</h2>
+{% for project in projects %}{% if project.featured %}{{ row(project.url, project.name, project.desc) }}{% endif %}{% endfor %}
+<a class="more" href="projects.html">All projects →</a></section>
+<section><h2>From the journal</h2>
+{% for entry in collections.notes %}{% if loop.index <= 3 %}{{ note(entry) }}{% endif %}{% endfor %}
+<a class="more" href="journal.html">Journal archive →</a></section>
